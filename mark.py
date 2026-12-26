@@ -18,3 +18,20 @@ print("Student Name:", name)
 print("Total Marks:", total)
 print("Average:", average)
 print("Grade:", grade)
+# Student Marks Calculator
+
+## Description
+A Python program to calculate student marks.
+
+## Features
+- Enter student name
+- Enter five subject marks
+- Calculate total marks
+- Calculate average
+- Display grade
+
+## Technology
+Python
+
+## AI Assistance
+Created with AI guidance and modified by me.
