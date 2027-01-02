@@ -1,33 +1,57 @@
 
-# Student Marks Manager
+# Nethra A | Student Developer Portfolio
 
-## New Thing I Learned
-Python File Handling
+## About Me
+Hello! I am Nethra, a first-year Computer Science and Engineering student at NPR College of Engineering and Technology.
 
-## About This Project
-This project helps users save and read student details using Python.
+I am interested in Python, problem solving, software development and DevOps.
 
-## Features
-- Enter student name.
-- Enter student marks.
-- Save student details in a text file.
-- Read saved student details.
+## My Learning Track
+- Python Programming
+- Git and GitHub
+- LeetCode Problem Solving
+- Aptitude Practice
+- English Communication
 
-## Technology Used
-Python
+## My Projects
 
-## Concepts Learned
-- open()
-- write()
-- read()
-- close()
+### 1. Student Marks Calculator
+- Developed using Python.
+- Calculates student marks, total and average.
+- Displays the student's grade.
 
-## How to Use
-- Run the Python program.
-- Enter student name.
-- Enter student marks.
-- View the saved details.
+### 2. Student Marks Manager
+- Developed using Python File Handling.
+- Saves student names and marks.
+- Reads saved student details from a text file.
+- Learned open(), write(), read() and close().
 
-## Learning Outcome
-I learned how to store and retrieve information using Python File Handling.
- 
+
+## Certification
+- Currently learning and working towards completing certification courses.
+
+## Field Observation
+- Observed the importance of digital skills in student learning.
+- Understood how technology helps students improve their knowledge and problem-solving skills.
+- Realised the importance of practical learning and regular practice.
+
+## LeetCode Practice
+- Solved 75 coding problems on LeetCode.
+- Practising problem-solving regularly.
+
+## Aptitude Practice
+- Practising quantitative aptitude.
+- Learning simplification and problem-solving techniques.
+
+## My Goal
+My short-term goal is to improve my programming and technical skills.
+
+My long-term goal is to become a DevOps Engineer and start my own company.
+
+## Technologies
+- Python
+- GitHub
+- LeetCode
+
+---
+Thank you for visiting my portfolio!
